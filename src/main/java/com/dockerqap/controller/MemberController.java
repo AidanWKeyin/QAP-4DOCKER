@@ -41,7 +41,7 @@ public class MemberController {
     // Search by name
     @GetMapping("/search/by-name")
     public List<Member> searchByName(@RequestParam String name) {
-        return memberRepository.findByNameContainingIgnoreCase(name);
+        return memberRepository.findByMemberNameContainingIgnoreCase(name);
     }
 
     // Search by membership type
