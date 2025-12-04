@@ -19,14 +19,13 @@ It demonstrates:
 - Spring Data JPA
 - MySQL 8
 - Docker / Docker Compose
-- (Optional) AWS RDS for MySQL
-- (Optional) AWS EC2 for deployment
+
 
 ---
 
 ## How to Run the Project
 
-### 1. Run with Docker (recommended for marking)
+### 1. Run with Docker 
 
 Prereqs:
 
